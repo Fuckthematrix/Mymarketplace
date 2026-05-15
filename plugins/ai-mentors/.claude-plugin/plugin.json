@@ -1,0 +1,19 @@
+{
+  "name": "ai-mentors",
+  "version": "1.0.0",
+  "description": "AI Factory Mentor Lab — 7 specialized mentors that help you use AI Factory effectively. Routes questions to domain experts with actionable answers.",
+  "author": {
+    "name": "AIFactory-Mentor",
+    "email": "[EMAIL_ADDRESS]"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai-factory",
+    "mentors",
+    "workflow",
+    "development",
+    "troubleshooting",
+    "configuration",
+    "skills"
+  ]
+}

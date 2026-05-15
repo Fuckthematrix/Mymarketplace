@@ -1,25 +1,33 @@
 {
-  "name": "my-team-plugin-marketplace",
+  "name": "MyMarketplace",
   "owner": {
-    "name": "Your Organization",
-    "email": "team@your-org.com"
+    "name": "MyMarketplace",
+    "email": "[EMAIL_ADDRESS]"
   },
   "metadata": {
-    "description": "A curated collection of Claude Code plugins for our team",
+    "description": "Marketplace for AIFactory-Mentor plugins",
     "version": "1.3.0"
   },
   "plugins": [
     {
-      "name": "hello-world",
-      "description": "A simple example plugin demonstrating basic Claude Code plugin functionality",
+      "name": "AIFactory-Mentor",
+      "description": "Plugin for AIFactory-Mentor",
       "version": "1.0.0",
       "author": {
         "name": "Your Team"
       },
       "source": "./plugins/hello-world",
       "category": "examples",
-      "tags": ["example", "tutorial", "getting-started"],
-      "keywords": ["example", "tutorial", "getting-started"]
+      "tags": [
+        "example",
+        "tutorial",
+        "getting-started"
+      ],
+      "keywords": [
+        "example",
+        "tutorial",
+        "getting-started"
+      ]
     },
     {
       "name": "plugin-development",
@@ -30,8 +38,47 @@
       },
       "source": "./plugins/plugin-development",
       "category": "developer-tools",
-      "tags": ["development", "plugins", "scaffold", "validation", "tools"],
-      "keywords": ["claude-code", "plugins", "developer-tools", "scaffold", "validation"]
+      "tags": [
+        "development",
+        "plugins",
+        "scaffold",
+        "validation",
+        "tools"
+      ],
+      "keywords": [
+        "claude-code",
+        "plugins",
+        "developer-tools",
+        "scaffold",
+        "validation"
+      ]
+    },
+    {
+      "name": "ai-mentors",
+      "description": "AI Factory Mentor Lab — 7 specialized mentors that help you use AI Factory effectively with expert routing and actionable answers",
+      "version": "1.0.0",
+      "author": {
+        "name": "AIFactory-Mentor"
+      },
+      "source": "./plugins/ai-mentors",
+      "category": "developer-tools",
+      "tags": [
+        "ai-factory",
+        "mentors",
+        "workflow",
+        "development",
+        "troubleshooting",
+        "configuration"
+      ],
+      "keywords": [
+        "ai-factory",
+        "mentors",
+        "workflow",
+        "development",
+        "troubleshooting",
+        "configuration",
+        "skills"
+      ]
     }
   ]
 }
